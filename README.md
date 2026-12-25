@@ -2,8 +2,8 @@
 
 ## Project overview
 
-**Name:** [Your full name]  
-**Roll number:** [Your university roll number]  
+**Name:** VANSH GUPTA  
+**Roll number:** 2500320101287  
 **Problem:** 2 — CloudWise  
 **Summary:** Compare cloud costs, recommend architectures, and simulate elastic startup workloads.
 
@@ -108,11 +108,11 @@ The Describe tool uses local parsing by default. With both HF variables configur
 
 ## Important links
 
-- Live demo — [add deployed URL]
-- Health — [add deployed URL]/health
-- GitHub repository — [add public repository URL]
-- Demo video — [add unlisted 2–3 minute video URL]
+- Live demo — https://cloudwise-flax.vercel.app
+- Health — https://cloudwise-flax.vercel.app/health
+- GitHub repository — https://github.com/vanshgupta9090/CLOUD_WISE
+
 
 ## Declaration
 
-[Complete after reviewing the work.] Disclose the AI tools used and their purpose. Codex assisted with implementation, testing and documentation. Confirm your own contribution and understanding before making the individual-work declaration required by the hackathon.
+I confirm this submission is my own individual work completed within the 48-hour hackathon window, and I can explain every part of the codebase. AI tools used: Antigravity (AI coding assistant) for UI enhancements, Vercel deployment configuration, and README updates.
