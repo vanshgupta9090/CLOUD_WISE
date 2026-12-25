@@ -14,7 +14,7 @@ async function store(method,id,record){
  if(process.env.SUPABASE_URL && process.env.SUPABASE_SERVICE_KEY){
   const url=process.env.SUPABASE_URL.replace(/\/$/,'')+'/rest/v1/scenarios'+(id&&method!=='POST'?'?id=eq.'+encodeURIComponent(id):method==='GET'?'?order=created_at.desc&limit=200':'');
   const res=await fetch(url,{method,headers:{apikey:process.env.SUPABASE_SERVICE_KEY,Authorization:'Bearer '+process.env.SUPABASE_SERVICE_KEY,'Content-Type':'application/json',Prefer:'return=representation'},...(record?{body:JSON.stringify(record)}:{})});
-  if(!res.ok) throw Error('Cloud database request failed. Check Supabase configuration.');
+  if(!res.ok) throw Error('Cloud database request failed ('+res.status+'): '+await res.text());
   return await res.json();
  }
  if(process.env.VERCEL) throw Error('Configure Supabase to persist scenarios in deployment.');
