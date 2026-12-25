@@ -52,4 +52,5 @@ export async function handler(req,res){
  const data=await readFile(root+'public/'+file);res.writeHead(200,{'Content-Type':file.endsWith('.js')?'text/javascript':file.endsWith('.css')?'text/css':'text/html'});res.end(data);
  }catch(e){console.error(e);json(res,500,{error:e.message||'Unexpected server error.'})}
 }
+export default handler;
 if(process.argv[1]&&fileURLToPath(import.meta.url)===process.argv[1])http.createServer(handler).listen(process.env.PORT||3000,process.env.HOST||'127.0.0.1',()=>console.log('CloudWise running on http://localhost:'+(process.env.PORT||3000)));
