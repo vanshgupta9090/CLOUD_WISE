@@ -36,7 +36,8 @@ function pdfReport(e){
 }
 export async function handler(req,res){
  try{
- const path=new URL(req.url,'http://localhost').pathname;
+ const u=new URL(req.url,'http://localhost');
+ const path=(u.pathname==='/api/index'&&u.searchParams.has('path'))?'/'+u.searchParams.get('path').replace(/^\/+/,''):u.pathname;
  if(path==='/health'&&req.method==='GET')return json(res,200,{roll_no:process.env.ROLL_NO||'unconfigured',problem:2,commit:(process.env.VERCEL_GIT_COMMIT_SHA||process.env.COMMIT_SHA||'local').slice(0,7)});
  if(path==='/api/config'&&req.method==='GET')return json(res,200,{config,templates,defaults,aiConfigured:!!(process.env.HF_TOKEN&&process.env.HF_MODEL)});
  if(path==='/api/describe'&&req.method==='POST'){try{const input=await body(req);return json(res,200,await describe(input.text))}catch(e){return json(res,400,{error:e.message})}}
