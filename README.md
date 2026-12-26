@@ -111,6 +111,7 @@ The Describe tool uses local parsing by default. With both HF variables configur
 - Live demo — https://cloudwise-flax.vercel.app
 - Health — https://cloudwise-flax.vercel.app/health
 - GitHub repository — https://github.com/vanshgupta9090/CLOUD_WISE
+- Demo video — https://drive.google.com/file/d/1Lckg24CGPJDirfRp9XGfQUOvjCXLauwD/view?usp=drivesdk
 
 
 ## Declaration
